@@ -7,12 +7,12 @@
 \header {
   dedication = "For Covenant Community Church and the Glory of God"
   title = "Psalm 16:6-11 -- The Psalms of David in Metre, pg 20-21"
-  subtitle = "(tune: Landas - NO CAPO)"
+  subtitle = "(tune: Landas, Piano: Key of G major, Guitar: NO CAPO)"
   instrument = "Voice"
   composer = "Traditional"
-  arranger = "Transposed: Stefan Driesner - May 2025"
+  arranger = "Transposed: Stefan Driesner - Dec 2026"
   meter = ""
-  copyright = "Copyright 2025 - All Rights Reserved"
+  copyright = "Copyright 2026 - All Rights Reserved"
 }
 
 global = {
@@ -60,43 +60,8 @@ versesVoiceThree = \lyricmode {
 
 % G major  ^\markup { \fret-diagram "6-3;5-2;4-o;3-o;2-3;1-3;" }
 % C9 major ^\markup { \fret-diagram "6-o;5-3;4-2;3-o;2-3;1-3;" }
+% A minor  ^\markup { \fret-diagram "6-o;5-o;4-2;3-2;2-1;1-o;" }
 % D major  ^\markup { \fret-diagram "6-x;5-o;4-o;3-2;2-3;1-2;" }
-
-MelodyVoice = \relative c {
-  \global
-  \dynamicUp
-  % Music follows here.
-  {
-    r2
-    \repeat volta 2
-    {
-      <d >4 |
-      % Verse 1
-      <d  >8  <e  >8  <d  >4  <g  >4  |
-      <fs >8  <e  >8  <e  >4  <e  >4  |
-      <c' >8  <a  >8  <g  >4  <fs >4  |
-      <g  >2                  <d  >4  |
-      <d  >8  <e  >8  <d  >4  <g  >4  |
-      <fs >8  <e  >8  <e  >4  <e  >4  |
-      <c' >8  <a  >8  <g  >4  <fs >4  |
-      <g  >2                  <d  >4  |
-      <g  >8  <b  >8  <d  >4  <b  >4  |
-      <b  >8  <a  >8  <a  >4  <b  >4  |
-      <g  >8  <fs >8  <e  >4  <a  >4  |
-      <g  >4         (<fs >4) <d  >4  |
-      <d  >8  <e  >8  <d  >4  <g  >4  |
-      <fs >8  <e  >8  <e  >4  <e  >4  |
-      <c' >8  <a  >8  <g  >4  <fs >4  |
-      <g  >2
-    }
-    r4
-  }
-  <g>2. <g>2.
-  \bar "|."
-}
-
-SAVoiceVerse = {
-}
 
 SAVoice = \relative c {
   \global
@@ -173,14 +138,6 @@ Chords = \new ChordNames {
   }
 }
 
-MelodyVoicePart = \new Staff \with {
-  instrumentName = "Melody"
-  midiInstrument = "Voice Oohs"
-} { \clef "treble_8" \MelodyVoice }
-\addlyrics { \versesVoiceOne }
-\addlyrics { \versesVoiceTwo }
-\addlyrics { \versesVoiceThree }
-
 SAVoicePart = \new Staff \with {
   instrumentName = "SA"
   midiInstrument = "Voice Oohs"
@@ -197,7 +154,6 @@ TBVoicePart = \new Staff \with {
 \score {
   <<
     \Chords
-    % \MelodyVoicePart
     \SAVoicePart
     \TBVoicePart
   >>
@@ -209,15 +165,3 @@ TBVoicePart = \new Staff \with {
     }
   }
 }
-
-%\markup {
-%  \fill-line {
-%    {
-%      \column {
-%        \left-align {
-%	  "    Amen"
-%        }
-%      }
-%    }
-%  }
-%}
