@@ -7,16 +7,16 @@
 \header {
   dedication = "For Covenant Community Church and the Glory of God"
   title = "Psalm 15 -- The Psalms of David in Metre, pg. 19-20"
-  subtitle = "(tune: Amazing Grace - Capo 3)"
+  subtitle = "(tune: Amazing Grace - Key of G, No Capo)"
   instrument = "Voice"
   composer = "Traditional"
-  arranger = "Transposed. Stefan Driesner - October 2024"
+  arranger = "Transposed. Stefan Driesner - December 2026"
   meter = ""
-  copyright = "Copyright 2024 - All Rights Reserved"
+  copyright = "Copyright 2026 - All Rights Reserved"
 }
 
 global = {
-  \key f \major
+  \key g \major
   \numericTimeSignature
   \time 3/4
 }
@@ -70,15 +70,15 @@ SAVoice = \relative c {
     r2
     \repeat volta 2
     {
-      <a  c  >4 |
+      <b  d  >4 |
       % Verse 1
-      <a   f' >2 <c  a' >8( <c  f>8)  | < c  a'>2 <bf g' >4  | <a f' >2 <bf d>4 | <a  c>2 <a  c>4 |
-      <a   f' >2 <c  a' >8( <c  f>8)  | < c  a'>2 <c g' >4   | <c  c'>2.( | <c  c'>2 ) <c a' >4 |
-      <c c'>4.(<c a'>8) <c c'>8(<c a'>8) | <c f >2 <c>4  | <bf d>4.(<c  f>8) <bf f'>8(<bf d>8) |
-      <a c>2 <c>4 | <a   f' >2 <c  a' >8( <c  f>8)  | < c  a'>2 <bf g' >4  | <c f>2.( <c f>2 )
+      <b   g'  >2  <d   b'  >8( <d   g   >8) | <d   b'  >2 <c   a'  >4  | <b   g'  >2 <c   e   >4 | <b   d   >2   <b   d   >4 |
+      <b   g'  >2  <d   b'  >8( <d   g   >8) | <d   b'  >2 <d   a'  >4  | <d   d'  >2.(           | <d   d'  >2 ) <d   b'  >4 |
+      <d   d'  >4.(<d   b'  >8) <d   d'  >8(<d   b'  >8) | <d   g   >2 <d>4  | <c e>4.(<e  g>8) <e g>8(<c e>8) |
+      <b   d   >2  <d>4 | <b   g' >2 <d   b'  >8(<d   g   >8)  | <d   b'  >2 <c   a'  >4 | <b g'>2.( <b g'>2 )
     }
   }
-  r4 <d  f  >2. <c  f  >2.
+  r4 <e  g  >2. <d  g  >2.
   \bar "|."
 }
 
@@ -90,25 +90,25 @@ TBVoice = \relative {
     r2
     \repeat volta 2
     {
-      <f  f'  >4 |
+      <g   g'  >4 |
       % Verse 1
-      <f c'>2 <f  f' >8( <a  f'>8)  | < c  f>2 < c e >4  | <d f >2 <bf f'>4 | <f  f'>2 <f  f'>4 |
-      <f   c' >2 <f  f' >8( <a  f'>8)  | < c  f>2 <bf e >4   | <a  f'>2.( | <a  f'>2 ) <f f' >4 |
-      <f' a>4.(<f>8) <f a>8(<f>8) | \relative c' <a f' >2 \relative c' <a f'>4  | \relative c' <bf f'>4.( \relative c' <a  f'>8) \relative c' <bf d>8(\relative c' <bf f'>8) |
-      \relative c <f f'>2 \relative c' <a f'>4 | \relative c' <d f >2 \relative c' <c  f >8( \relative c' <c  a'>8)  | \relative c' < c  c'>2 \relative c' <c bf' >4  | \relative c' <f a>2.( \relative c' <f a>2 )
+      <g   d'  >2 <g   g'  >8( <b  g'>8)  | <d   g   >2 <d   fs  >4 | <e   g   >2 <c   g'  >4 | <g   g'  >2 <g   g'  >4 |
+      <g   d'  >2 <g   g'  >8( <b  g'>8)  | <d   g   >2 <c   fs  >4 | <b   g'  >2.( | <b   g'  >2 ) <g   g'  >4 |
+      <g'  b   >4.(<g>8) <g   b   >8(<g>8) |  \relative c' <b   g'  >2  \relative c' <b   g'  >4 |  \relative c' <c   g'  >2  \relative c' <c   g'  >4 |
+       \relative c' <g   g'  >2 \relative c' <b   g'  >4 | \relative c' <e   g   >2 \relative c' <d   g   >8( \relative c' <d   b'  >8)  | \relative c' <d   g   >2 \relative c' <d   fs  >4  | \relative c' <g g'>2.( \relative c' <g g'>2 )
     }
   }
-  r4 <bf,  bf'  >2. <f'  a  >2.
+  r4 <c,  c'  >2. <g  b' >2.
   \bar "|."
 }
 
 Chords = \new ChordNames {
   \chordmode {
-    r2 <f>4 <f>2. <f>2. <bf>2. <f>2.
-    <f>2. <f>2. <c>2. <c>2.
-    <f>2. <f>2. <bf>2. <f>2.
-    d2.:m <c>2. <f>2. <f>2
-    r4 <bf>2. <f>2.
+    r2 <g>4 <g>2. <g>2. <c>2. <g>2.
+    <g>2. <g>2. <g>2. <g>2.
+    <g>2. <g>2. <c>2. <g>2.
+    e2.:m <g>2 <d>4 <g>2. <g>2
+    r4 <c>2. <g>2.
   }
 }
 
@@ -138,22 +138,6 @@ TBVoicePart = \new Staff \with {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 100 4)
-    }
-  }
-}
-
-\markup {
-  \fill-line {
-    {
-      \column {
-        \left-align {
-	" Guitar w/Capo 3:"
-	" F    => D"
-	" Bb  => G"
-	" C    => A"
-	" Dm => Bm"
-        }
-      }
     }
   }
 }
